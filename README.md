@@ -36,14 +36,15 @@ npm install -g hexo-cli
 ```bash
 git clone -b hexo git@github.com:cwp0/cwp0.github.io.git
 cd cwp0.github.io
+git submodule update --init --recursive
 ```
 
-> **注意**：请切换到 `hexo` 分支，该分支包含博客源码。
+> **注意**：`hexo` 分支包含博客源码；初始化子模块会拉取 Butterfly 主题。
 
 ### 2. 安装依赖
 
 ```bash
-npm install
+npm ci
 ```
 
 ### 3. 本地预览
