@@ -1,0 +1,21 @@
+.gitmodules
+  s_51587b37563da1::t_7176ff68bbb8a8 1-3
+README.md
+  s_51587b37563da1::t_a465edab009f64 39,42,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "d1723114e15fca9967a51d7908fbd70a3d03ab9f",
+  "prompts": {},
+  "sessions": {
+    "s_51587b37563da1": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_d3u2rdd806fy",
+        "model": "gpt-6-luna-2026-09-22"
+      },
+      "human_author": "cwp0 <wenpengchen@njust.edu.cn>"
+    }
+  }
+}
