@@ -1,0 +1,19 @@
+source/_posts/Agent开发知识点.md
+  s_f4472f1a351bb4::t_4d0c51c3548189 1987-2017
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "e9dc086ec756c3a00cfa21cbd45162638f005b2f",
+  "prompts": {},
+  "sessions": {
+    "s_f4472f1a351bb4": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_fi589mve1495",
+        "model": "kimi-k3.1-pro"
+      },
+      "human_author": "cwp0 <wenpengchen@njust.edu.cn>"
+    }
+  }
+}
